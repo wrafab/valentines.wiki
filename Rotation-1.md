@@ -1,6 +1,30 @@
 Electronics
 
-We started off our electronics with working with breadboards. A breadboard is used to help with circuitry. 
+This rotation we started off with learning about electronics and specific components. This will help us with the rest of the course since electronics are everywhere.
+
+     Specific Components
+Capacitor: A capacitor is a component used to store a little bit of energy to then be put back into the circuit when necessary. We learned about two capacitors, ceramic and electrolytic. 
+
+Transistor: A component with three prongs used to amplify a current or switch signals trough a circuit.
+
+Resistor: A component that when put into a circuit helps limit the amount of power (resists it) to make sure nothing shorts out.
+
+LED: (Light-emitting Diode) Two pronged component that produces light. 
+
+Diode: A two pronged component that allows for a circuit to go one way but not the other.
+
+Potentiometer: A three pronged component that has a rotating thing on top to allow a sliding of voltage.
+
+Breadboard: A board made to plug in specific components to create circuits.
+
+Multimeter: A device made to measure current, voltage and resistance.
+
+Switch: A component that turns off and on a circuit.
+
+     Voltage is the amount of potential energy between two points on a circuit, while current is the electrical flow in a circuit and resistance is the opposition of the passage of electrical current.
+
+
+Here are some of the breadboard circuits we did
 
 - ![](https://github.com/wrafab/valentines/blob/gh-pages/folder1/p1.jpg)
 
