@@ -21,8 +21,11 @@ Multimeter: A device made to measure current, voltage and resistance.
 
 Switch: A component that turns off and on a circuit.
 
-     Voltage is the amount of potential energy between two points on a circuit, while current is the electrical flow in a circuit and resistance is the opposition of the passage of electrical current.
+     Voltage v Current v Resistance
+Voltage is the amount of potential energy between two points on a circuit, while current is the electrical flow in a circuit and resistance is the opposition of the passage of electrical current.
 
+     AC / DC
+AC (alternating current) is electrical current found in all of our houses. It can go much further distances than DC (direct current) which is found in batteries. We use AC because it can go above and below ground which can be seen when shown on a graph (looks like a sine wave).
 
 Here are some of the breadboard circuits we did
 
