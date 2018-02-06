@@ -2,7 +2,7 @@ Electronics
 
 We started off our electronics with working with breadboards. A breadboard is used to help with circuitry. 
 
--https://github.com/wrafab/valentines/blob/gh-pages/folder1/p1.jpg
+-!https://github.com/wrafab/valentines/blob/gh-pages/folder1/p1.jpg!
 -https://github.com/wrafab/valentines/blob/gh-pages/folder1/p2.jpg
 -https://github.com/wrafab/valentines/blob/gh-pages/folder1/p3.jpg
 -https://github.com/wrafab/valentines/blob/gh-pages/folder1/p4.jpg
