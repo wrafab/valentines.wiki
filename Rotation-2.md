@@ -1,5 +1,7 @@
 Arduino
 
+Arduino is a circuit board that we connect to our breadboards to create circuits. We made different projects ranging from simply lighting up an LED to making a mini video game and creating a moving car. This was possible due to the combination of hardware and software. The Arduino code let us control the board making it able to make these projects.
+
 - ![](https://github.com/wrafab/valentines/blob/gh-pages/folder2/a1.jpg)
 
 - ![](https://github.com/wrafab/valentines/blob/gh-pages/folder2/a2.jpg)
